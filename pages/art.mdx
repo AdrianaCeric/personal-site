@@ -12,7 +12,7 @@ export function WatercolourSplash() {
   return (
     <svg
       aria-hidden="true"
-      style={{ position: 'absolute', top: '-10px', right: '-10px', pointerEvents: 'none', opacity: 0.18, zIndex: 0 }}
+      style={{ position: 'absolute', top: '2rem', right: '0', pointerEvents: 'none', opacity: 0.18, zIndex: 0 }}
       width="260" height="140" viewBox="0 0 260 140"
     >
       <ellipse cx="160" cy="70" rx="140" ry="60" fill="#ff7a85" filter="url(#watercolor-splash)" />
@@ -118,13 +118,10 @@ export function Gallery() {
   )
 }
 
-<div style={{ position: 'relative' }}>
-  <WatercolourSplash />
+<WatercolourSplash />
 
 # Gallery
 
 I love experimenting with blends of oil, gouache and acrylic in a playful style. I am inspired by the colourful cities, urban forms, streets, and the Adriatic Sea. If you would like to purchase a piece, [contact me!](mailto:adriana.ceric@gmail.com)
-
-</div>
 
 <Gallery />

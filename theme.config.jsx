@@ -4,7 +4,10 @@ const DEFAULT_DESCRIPTION =
   'Civil engineering student, transportation planner, and civic technologist based in Waterloo, Ontario.'
 const DEFAULT_IMAGE = `${SITE_URL}/images/waterloo2.png`
 
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December']
+
 export default {
+  dateFormatter: (date) => `${MONTHS[date.getUTCMonth()]} ${date.getUTCDate()}, ${date.getUTCFullYear()}`,
   head: ({ title, meta }) => {
     const pageTitle = title ? `${title} – Adriana Ceric` : 'Adriana Ceric'
     const description = meta.description || DEFAULT_DESCRIPTION
@@ -35,7 +38,7 @@ export default {
   },
   footer: (
   <small style={{ display: 'block', marginTop: '8rem' }}>
-    <time>{YEAR}</time> © Adriana Ceric
+    <time suppressHydrationWarning>{YEAR}</time> © Adriana Ceric
     <style jsx>{`
       small a {
         float: right;
