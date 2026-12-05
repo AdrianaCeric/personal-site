@@ -1,7 +1,7 @@
 const YEAR = new Date().getFullYear()
 const SITE_URL = 'https://aceric.vercel.app'
 const DEFAULT_DESCRIPTION =
-  'Civil engineering student, transportation planner, and civic technologist based in Waterloo, Ontario.'
+  'Civil engineering graduate, transportation planner, and transit data developer based in Waterloo, Ontario.'
 const DEFAULT_IMAGE = `${SITE_URL}/images/waterloo2.png`
 
 const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December']
